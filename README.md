@@ -57,3 +57,7 @@ As versões até a v10 foram testadas num Apple IIe real. As v11 a v13 (teste de
 - Padrões de teste acrescentados: convertidos das bibliotecas de dispositivos do software do programador **Elnec**.
 - Fotos da placa no manual: **AppleBox / J.E.H. Walsh** (applefritter.com).
 - Versão 2.0: **Tabajara Labs** — [tabalabs.com.br](https://tabalabs.com.br), 2026.
+
+## Licença
+
+Conteúdo original sob **CC BY‑NC 4.0**: uso livre, inclusive em outros projetos, **desde que citada a origem (Tabajara Labs)** e **sem fins comerciais**. Detalhes em [`LICENCA.md`](LICENCA.md); texto legal em `LICENSE`. Material de terceiros mantém as licenças originais.
