@@ -1,0 +1,3784 @@
+{
+"TAB74.LIB": [
+{
+"nome": "7400",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 28
+},
+{
+"nome": "7401",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 1,
+"bytes": 28
+},
+{
+"nome": "7402",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 28
+},
+{
+"nome": "7403",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 1,
+"bytes": 28
+},
+{
+"nome": "7404",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 3,
+"bytes": 25
+},
+{
+"nome": "7405",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 1,
+"bytes": 25
+},
+{
+"nome": "7406",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 1,
+"bytes": 25
+},
+{
+"nome": "7407",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 0,
+"bytes": 25
+},
+{
+"nome": "7408",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 28
+},
+{
+"nome": "7409",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 1,
+"bytes": 28
+},
+{
+"nome": "7410",
+"pinos": 14,
+"vetores": 13,
+"herdado": false,
+"flags": 3,
+"bytes": 42
+},
+{
+"nome": "7411",
+"pinos": 14,
+"vetores": 12,
+"herdado": false,
+"flags": 1,
+"bytes": 40
+},
+{
+"nome": "7412",
+"pinos": 14,
+"vetores": 10,
+"herdado": false,
+"flags": 1,
+"bytes": 37
+},
+{
+"nome": "7413",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 42
+},
+{
+"nome": "7414",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 3,
+"bytes": 25
+},
+{
+"nome": "7415",
+"pinos": 14,
+"vetores": 12,
+"herdado": false,
+"flags": 1,
+"bytes": 40
+},
+{
+"nome": "7416",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 1,
+"bytes": 25
+},
+{
+"nome": "7417",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 0,
+"bytes": 25
+},
+{
+"nome": "7418",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 42
+},
+{
+"nome": "7419",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 3,
+"bytes": 25
+},
+{
+"nome": "7420",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 3,
+"bytes": 42
+},
+{
+"nome": "7421",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 42
+},
+{
+"nome": "7422",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 0,
+"bytes": 42
+},
+{
+"nome": "7424",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 28
+},
+{
+"nome": "7425",
+"pinos": 14,
+"vetores": 32,
+"herdado": false,
+"flags": 1,
+"bytes": 70
+},
+{
+"nome": "7426",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 1,
+"bytes": 28
+},
+{
+"nome": "7427",
+"pinos": 14,
+"vetores": 8,
+"herdado": false,
+"flags": 1,
+"bytes": 34
+},
+{
+"nome": "7428",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 1,
+"bytes": 28
+},
+{
+"nome": "7430",
+"pinos": 14,
+"vetores": 34,
+"herdado": false,
+"flags": 3,
+"bytes": 61
+},
+{
+"nome": "7432",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 28
+},
+{
+"nome": "7433",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 0,
+"bytes": 28
+},
+{
+"nome": "7434",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 2,
+"bytes": 25
+},
+{
+"nome": "7435",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 2,
+"bytes": 25
+},
+{
+"nome": "7436",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 0,
+"bytes": 28
+},
+{
+"nome": "7437",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 1,
+"bytes": 28
+},
+{
+"nome": "7438",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 1,
+"bytes": 28
+},
+{
+"nome": "7439",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 2,
+"bytes": 28
+},
+{
+"nome": "7440",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 42
+},
+{
+"nome": "7442",
+"pinos": 16,
+"vetores": 16,
+"herdado": false,
+"flags": 3,
+"bytes": 50
+},
+{
+"nome": "7443",
+"pinos": 16,
+"vetores": 16,
+"herdado": false,
+"flags": 2,
+"bytes": 50
+},
+{
+"nome": "7444",
+"pinos": 16,
+"vetores": 16,
+"herdado": false,
+"flags": 2,
+"bytes": 50
+},
+{
+"nome": "7445",
+"pinos": 16,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 50
+},
+{
+"nome": "7446",
+"pinos": 16,
+"vetores": 48,
+"herdado": false,
+"flags": 1,
+"bytes": 160
+},
+{
+"nome": "7447",
+"pinos": 16,
+"vetores": 48,
+"herdado": false,
+"flags": 1,
+"bytes": 160
+},
+{
+"nome": "7448",
+"pinos": 16,
+"vetores": 48,
+"herdado": false,
+"flags": 3,
+"bytes": 160
+},
+{
+"nome": "7449",
+"pinos": 14,
+"vetores": 32,
+"herdado": false,
+"flags": 1,
+"bytes": 70
+},
+{
+"nome": "7450",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 0,
+"bytes": 42
+},
+{
+"nome": "7451",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 42
+},
+{
+"nome": "7451_LS",
+"pinos": 14,
+"vetores": 64,
+"herdado": false,
+"flags": 3,
+"bytes": 121
+},
+{
+"nome": "7454",
+"pinos": 14,
+"vetores": 27,
+"herdado": false,
+"flags": 3,
+"bytes": 53
+},
+{
+"nome": "7454_LS",
+"pinos": 14,
+"vetores": 26,
+"herdado": false,
+"flags": 3,
+"bytes": 61
+},
+{
+"nome": "7455",
+"pinos": 14,
+"vetores": 26,
+"herdado": false,
+"flags": 1,
+"bytes": 52
+},
+{
+"nome": "7464",
+"pinos": 14,
+"vetores": 28,
+"herdado": false,
+"flags": 2,
+"bytes": 64
+},
+{
+"nome": "7465",
+"pinos": 14,
+"vetores": 29,
+"herdado": false,
+"flags": 2,
+"bytes": 66
+},
+{
+"nome": "7470",
+"pinos": 14,
+"vetores": 74,
+"herdado": false,
+"flags": 0,
+"bytes": 133
+},
+{
+"nome": "7472",
+"pinos": 14,
+"vetores": 102,
+"herdado": false,
+"flags": 0,
+"bytes": 175
+},
+{
+"nome": "7473",
+"pinos": 14,
+"vetores": 32,
+"herdado": false,
+"flags": 3,
+"bytes": 94
+},
+{
+"nome": "7474",
+"pinos": 14,
+"vetores": 21,
+"herdado": false,
+"flags": 3,
+"bytes": 57
+},
+{
+"nome": "7475",
+"pinos": 16,
+"vetores": 50,
+"herdado": false,
+"flags": 1,
+"bytes": 135
+},
+{
+"nome": "7476",
+"pinos": 16,
+"vetores": 26,
+"herdado": false,
+"flags": 1,
+"bytes": 71
+},
+{
+"nome": "7477",
+"pinos": 14,
+"vetores": 38,
+"herdado": false,
+"flags": 1,
+"bytes": 79
+},
+{
+"nome": "7478_LS",
+"pinos": 14,
+"vetores": 40,
+"herdado": false,
+"flags": 3,
+"bytes": 90
+},
+{
+"nome": "7482",
+"pinos": 14,
+"vetores": 32,
+"herdado": false,
+"flags": 2,
+"bytes": 54
+},
+{
+"nome": "7483",
+"pinos": 16,
+"vetores": 82,
+"herdado": false,
+"flags": 3,
+"bytes": 166
+},
+{
+"nome": "7485",
+"pinos": 16,
+"vetores": 13,
+"herdado": false,
+"flags": 3,
+"bytes": 45
+},
+{
+"nome": "7486",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 28
+},
+{
+"nome": "7487",
+"pinos": 14,
+"vetores": 11,
+"herdado": false,
+"flags": 2,
+"bytes": 36
+},
+{
+"nome": "7489",
+"pinos": 16,
+"vetores": 209,
+"herdado": false,
+"flags": 3,
+"bytes": 493
+},
+{
+"nome": "7490",
+"pinos": 14,
+"vetores": 36,
+"herdado": false,
+"flags": 3,
+"bytes": 67
+},
+{
+"nome": "7491",
+"pinos": 14,
+"vetores": 38,
+"herdado": false,
+"flags": 2,
+"bytes": 56
+},
+{
+"nome": "7492",
+"pinos": 14,
+"vetores": 32,
+"herdado": false,
+"flags": 3,
+"bytes": 58
+},
+{
+"nome": "7493",
+"pinos": 14,
+"vetores": 28,
+"herdado": false,
+"flags": 3,
+"bytes": 54
+},
+{
+"nome": "7495",
+"pinos": 14,
+"vetores": 26,
+"herdado": false,
+"flags": 3,
+"bytes": 81
+},
+{
+"nome": "7496",
+"pinos": 16,
+"vetores": 27,
+"herdado": false,
+"flags": 3,
+"bytes": 90
+},
+{
+"nome": "74107",
+"pinos": 14,
+"vetores": 138,
+"herdado": false,
+"flags": 3,
+"bytes": 334
+},
+{
+"nome": "74109",
+"pinos": 16,
+"vetores": 38,
+"herdado": false,
+"flags": 3,
+"bytes": 99
+},
+{
+"nome": "74112",
+"pinos": 16,
+"vetores": 76,
+"herdado": false,
+"flags": 1,
+"bytes": 175
+},
+{
+"nome": "74113",
+"pinos": 14,
+"vetores": 46,
+"herdado": false,
+"flags": 1,
+"bytes": 127
+},
+{
+"nome": "74114",
+"pinos": 14,
+"vetores": 36,
+"herdado": false,
+"flags": 1,
+"bytes": 82
+},
+{
+"nome": "74125",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 1,
+"bytes": 31
+},
+{
+"nome": "74126",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 1,
+"bytes": 31
+},
+{
+"nome": "74128",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 29
+},
+{
+"nome": "74132",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 1,
+"bytes": 29
+},
+{
+"nome": "74133",
+"pinos": 16,
+"vetores": 39,
+"herdado": false,
+"flags": 3,
+"bytes": 92
+},
+{
+"nome": "74134",
+"pinos": 16,
+"vetores": 39,
+"herdado": false,
+"flags": 2,
+"bytes": 97
+},
+{
+"nome": "74135",
+"pinos": 16,
+"vetores": 10,
+"herdado": false,
+"flags": 3,
+"bytes": 41
+},
+{
+"nome": "74136",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 1,
+"bytes": 29
+},
+{
+"nome": "74137",
+"pinos": 16,
+"vetores": 37,
+"herdado": false,
+"flags": 1,
+"bytes": 88
+},
+{
+"nome": "74138",
+"pinos": 16,
+"vetores": 64,
+"herdado": false,
+"flags": 3,
+"bytes": 135
+},
+{
+"nome": "74139",
+"pinos": 16,
+"vetores": 8,
+"herdado": false,
+"flags": 3,
+"bytes": 37
+},
+{
+"nome": "74140",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 43
+},
+{
+"nome": "74141",
+"pinos": 16,
+"vetores": 16,
+"herdado": false,
+"flags": 0,
+"bytes": 51
+},
+{
+"nome": "74145",
+"pinos": 16,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 51
+},
+{
+"nome": "74147",
+"pinos": 16,
+"vetores": 106,
+"herdado": false,
+"flags": 1,
+"bytes": 196
+},
+{
+"nome": "74148",
+"pinos": 16,
+"vetores": 75,
+"herdado": false,
+"flags": 1,
+"bytes": 155
+},
+{
+"nome": "74151",
+"pinos": 16,
+"vetores": 58,
+"herdado": false,
+"flags": 3,
+"bytes": 125
+},
+{
+"nome": "74152",
+"pinos": 14,
+"vetores": 42,
+"herdado": false,
+"flags": 1,
+"bytes": 86
+},
+{
+"nome": "74153",
+"pinos": 16,
+"vetores": 58,
+"herdado": false,
+"flags": 1,
+"bytes": 125
+},
+{
+"nome": "74155",
+"pinos": 16,
+"vetores": 19,
+"herdado": false,
+"flags": 1,
+"bytes": 57
+},
+{
+"nome": "74156",
+"pinos": 16,
+"vetores": 22,
+"herdado": false,
+"flags": 1,
+"bytes": 62
+},
+{
+"nome": "74157",
+"pinos": 16,
+"vetores": 27,
+"herdado": false,
+"flags": 3,
+"bytes": 71
+},
+{
+"nome": "74158",
+"pinos": 16,
+"vetores": 27,
+"herdado": false,
+"flags": 3,
+"bytes": 71
+},
+{
+"nome": "74160",
+"pinos": 16,
+"vetores": 43,
+"herdado": false,
+"flags": 3,
+"bytes": 104
+},
+{
+"nome": "74161",
+"pinos": 16,
+"vetores": 49,
+"herdado": false,
+"flags": 3,
+"bytes": 115
+},
+{
+"nome": "74162",
+"pinos": 16,
+"vetores": 41,
+"herdado": false,
+"flags": 3,
+"bytes": 126
+},
+{
+"nome": "74163",
+"pinos": 16,
+"vetores": 52,
+"herdado": false,
+"flags": 3,
+"bytes": 153
+},
+{
+"nome": "74164",
+"pinos": 14,
+"vetores": 25,
+"herdado": false,
+"flags": 3,
+"bytes": 64
+},
+{
+"nome": "74165",
+"pinos": 16,
+"vetores": 147,
+"herdado": false,
+"flags": 3,
+"bytes": 299
+},
+{
+"nome": "74166",
+"pinos": 16,
+"vetores": 53,
+"herdado": false,
+"flags": 3,
+"bytes": 123
+},
+{
+"nome": "74168",
+"pinos": 16,
+"vetores": 69,
+"herdado": false,
+"flags": 2,
+"bytes": 196
+},
+{
+"nome": "74169",
+"pinos": 16,
+"vetores": 59,
+"herdado": false,
+"flags": 2,
+"bytes": 171
+},
+{
+"nome": "74170",
+"pinos": 16,
+"vetores": 80,
+"herdado": false,
+"flags": 3,
+"bytes": 163
+},
+{
+"nome": "74173",
+"pinos": 16,
+"vetores": 30,
+"herdado": false,
+"flags": 3,
+"bytes": 95
+},
+{
+"nome": "74174",
+"pinos": 16,
+"vetores": 21,
+"herdado": false,
+"flags": 3,
+"bytes": 79
+},
+{
+"nome": "74175",
+"pinos": 16,
+"vetores": 15,
+"herdado": false,
+"flags": 3,
+"bytes": 65
+},
+{
+"nome": "74176",
+"pinos": 14,
+"vetores": 30,
+"herdado": false,
+"flags": 2,
+"bytes": 72
+},
+{
+"nome": "74177",
+"pinos": 14,
+"vetores": 35,
+"herdado": false,
+"flags": 2,
+"bytes": 80
+},
+{
+"nome": "74178",
+"pinos": 14,
+"vetores": 28,
+"herdado": false,
+"flags": 2,
+"bytes": 83
+},
+{
+"nome": "74179",
+"pinos": 16,
+"vetores": 71,
+"herdado": false,
+"flags": 2,
+"bytes": 201
+},
+{
+"nome": "74180",
+"pinos": 14,
+"vetores": 40,
+"herdado": false,
+"flags": 0,
+"bytes": 83
+},
+{
+"nome": "74182",
+"pinos": 16,
+"vetores": 93,
+"herdado": false,
+"flags": 0,
+"bytes": 186
+},
+{
+"nome": "74183",
+"pinos": 14,
+"vetores": 8,
+"herdado": false,
+"flags": 3,
+"bytes": 33
+},
+{
+"nome": "74185",
+"pinos": 16,
+"vetores": 88,
+"herdado": false,
+"flags": 2,
+"bytes": 155
+},
+{
+"nome": "74189",
+"pinos": 16,
+"vetores": 209,
+"herdado": false,
+"flags": 3,
+"bytes": 494
+},
+{
+"nome": "74190",
+"pinos": 16,
+"vetores": 47,
+"herdado": false,
+"flags": 3,
+"bytes": 123
+},
+{
+"nome": "74191",
+"pinos": 16,
+"vetores": 59,
+"herdado": false,
+"flags": 3,
+"bytes": 134
+},
+{
+"nome": "74192",
+"pinos": 16,
+"vetores": 48,
+"herdado": false,
+"flags": 1,
+"bytes": 125
+},
+{
+"nome": "74193",
+"pinos": 16,
+"vetores": 58,
+"herdado": false,
+"flags": 3,
+"bytes": 139
+},
+{
+"nome": "74194",
+"pinos": 16,
+"vetores": 39,
+"herdado": false,
+"flags": 3,
+"bytes": 97
+},
+{
+"nome": "74195",
+"pinos": 16,
+"vetores": 41,
+"herdado": false,
+"flags": 3,
+"bytes": 126
+},
+{
+"nome": "74196",
+"pinos": 14,
+"vetores": 31,
+"herdado": false,
+"flags": 0,
+"bytes": 70
+},
+{
+"nome": "74197",
+"pinos": 14,
+"vetores": 32,
+"herdado": false,
+"flags": 1,
+"bytes": 75
+},
+{
+"nome": "74219",
+"pinos": 16,
+"vetores": 209,
+"herdado": false,
+"flags": 2,
+"bytes": 494
+},
+{
+"nome": "74230",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 0,
+"bytes": 46
+},
+{
+"nome": "74231",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 0,
+"bytes": 46
+},
+{
+"nome": "74237",
+"pinos": 16,
+"vetores": 46,
+"herdado": false,
+"flags": 0,
+"bytes": 104
+},
+{
+"nome": "74238",
+"pinos": 16,
+"vetores": 64,
+"herdado": false,
+"flags": 0,
+"bytes": 135
+},
+{
+"nome": "74239",
+"pinos": 16,
+"vetores": 8,
+"herdado": false,
+"flags": 0,
+"bytes": 37
+},
+{
+"nome": "74240",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 3,
+"bytes": 46
+},
+{
+"nome": "74241",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 3,
+"bytes": 46
+},
+{
+"nome": "74242",
+"pinos": 14,
+"vetores": 48,
+"herdado": false,
+"flags": 1,
+"bytes": 179
+},
+{
+"nome": "74243",
+"pinos": 14,
+"vetores": 57,
+"herdado": false,
+"flags": 1,
+"bytes": 209
+},
+{
+"nome": "74244",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 3,
+"bytes": 46
+},
+{
+"nome": "74245",
+"pinos": 20,
+"vetores": 51,
+"herdado": false,
+"flags": 3,
+"bytes": 342
+},
+{
+"nome": "74246",
+"pinos": 16,
+"vetores": 48,
+"herdado": false,
+"flags": 3,
+"bytes": 161
+},
+{
+"nome": "74247",
+"pinos": 16,
+"vetores": 48,
+"herdado": false,
+"flags": 1,
+"bytes": 161
+},
+{
+"nome": "74248",
+"pinos": 16,
+"vetores": 48,
+"herdado": false,
+"flags": 1,
+"bytes": 161
+},
+{
+"nome": "74249",
+"pinos": 16,
+"vetores": 48,
+"herdado": false,
+"flags": 3,
+"bytes": 161
+},
+{
+"nome": "74251",
+"pinos": 16,
+"vetores": 58,
+"herdado": false,
+"flags": 1,
+"bytes": 139
+},
+{
+"nome": "74253",
+"pinos": 16,
+"vetores": 58,
+"herdado": false,
+"flags": 1,
+"bytes": 139
+},
+{
+"nome": "74256",
+"pinos": 16,
+"vetores": 42,
+"herdado": false,
+"flags": 0,
+"bytes": 97
+},
+{
+"nome": "74257",
+"pinos": 16,
+"vetores": 32,
+"herdado": false,
+"flags": 1,
+"bytes": 95
+},
+{
+"nome": "74258",
+"pinos": 16,
+"vetores": 24,
+"herdado": false,
+"flags": 1,
+"bytes": 77
+},
+{
+"nome": "74259",
+"pinos": 16,
+"vetores": 83,
+"herdado": false,
+"flags": 1,
+"bytes": 169
+},
+{
+"nome": "74260",
+"pinos": 14,
+"vetores": 35,
+"herdado": false,
+"flags": 1,
+"bytes": 76
+},
+{
+"nome": "74266",
+"pinos": 14,
+"vetores": 5,
+"herdado": false,
+"flags": 1,
+"bytes": 31
+},
+{
+"nome": "74273",
+"pinos": 20,
+"vetores": 18,
+"herdado": false,
+"flags": 1,
+"bytes": 84
+},
+{
+"nome": "74276",
+"pinos": 20,
+"vetores": 29,
+"herdado": false,
+"flags": 3,
+"bytes": 103
+},
+{
+"nome": "74279",
+"pinos": 16,
+"vetores": 35,
+"herdado": false,
+"flags": 1,
+"bytes": 85
+},
+{
+"nome": "74280",
+"pinos": 14,
+"vetores": 26,
+"herdado": false,
+"flags": 1,
+"bytes": 59
+},
+{
+"nome": "74283",
+"pinos": 16,
+"vetores": 82,
+"herdado": false,
+"flags": 1,
+"bytes": 167
+},
+{
+"nome": "74284",
+"pinos": 16,
+"vetores": 94,
+"herdado": false,
+"flags": 2,
+"bytes": 188
+},
+{
+"nome": "74285",
+"pinos": 16,
+"vetores": 156,
+"herdado": false,
+"flags": 2,
+"bytes": 296
+},
+{
+"nome": "74289",
+"pinos": 16,
+"vetores": 209,
+"herdado": false,
+"flags": 3,
+"bytes": 494
+},
+{
+"nome": "74290",
+"pinos": 14,
+"vetores": 38,
+"herdado": false,
+"flags": 2,
+"bytes": 80
+},
+{
+"nome": "74293",
+"pinos": 14,
+"vetores": 30,
+"herdado": false,
+"flags": 0,
+"bytes": 61
+},
+{
+"nome": "74295",
+"pinos": 14,
+"vetores": 30,
+"herdado": false,
+"flags": 1,
+"bytes": 87
+},
+{
+"nome": "74298",
+"pinos": 16,
+"vetores": 32,
+"herdado": false,
+"flags": 1,
+"bytes": 99
+},
+{
+"nome": "74299",
+"pinos": 20,
+"vetores": 59,
+"herdado": false,
+"flags": 1,
+"bytes": 282
+},
+{
+"nome": "74319",
+"pinos": 16,
+"vetores": 209,
+"herdado": false,
+"flags": 2,
+"bytes": 494
+},
+{
+"nome": "74323",
+"pinos": 20,
+"vetores": 69,
+"herdado": false,
+"flags": 1,
+"bytes": 343
+},
+{
+"nome": "74340",
+"pinos": 20,
+"vetores": 6,
+"herdado": false,
+"flags": 2,
+"bytes": 43
+},
+{
+"nome": "74341",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 2,
+"bytes": 46
+},
+{
+"nome": "74344",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 2,
+"bytes": 46
+},
+{
+"nome": "74347",
+"pinos": 16,
+"vetores": 48,
+"herdado": false,
+"flags": 0,
+"bytes": 161
+},
+{
+"nome": "74348",
+"pinos": 16,
+"vetores": 45,
+"herdado": false,
+"flags": 3,
+"bytes": 119
+},
+{
+"nome": "74352",
+"pinos": 16,
+"vetores": 58,
+"herdado": false,
+"flags": 1,
+"bytes": 125
+},
+{
+"nome": "74353",
+"pinos": 16,
+"vetores": 58,
+"herdado": false,
+"flags": 0,
+"bytes": 139
+},
+{
+"nome": "74354",
+"pinos": 20,
+"vetores": 102,
+"herdado": false,
+"flags": 0,
+"bytes": 278
+},
+{
+"nome": "74355",
+"pinos": 20,
+"vetores": 124,
+"herdado": false,
+"flags": 0,
+"bytes": 302
+},
+{
+"nome": "74356",
+"pinos": 20,
+"vetores": 232,
+"herdado": false,
+"flags": 0,
+"bytes": 632
+},
+{
+"nome": "74357",
+"pinos": 20,
+"vetores": 91,
+"herdado": false,
+"flags": 2,
+"bytes": 251
+},
+{
+"nome": "74363",
+"pinos": 20,
+"vetores": 19,
+"herdado": false,
+"flags": 2,
+"bytes": 88
+},
+{
+"nome": "74364",
+"pinos": 20,
+"vetores": 17,
+"herdado": false,
+"flags": 2,
+"bytes": 79
+},
+{
+"nome": "74365",
+"pinos": 16,
+"vetores": 14,
+"herdado": false,
+"flags": 1,
+"bytes": 58
+},
+{
+"nome": "74366",
+"pinos": 16,
+"vetores": 13,
+"herdado": false,
+"flags": 1,
+"bytes": 56
+},
+{
+"nome": "74367",
+"pinos": 16,
+"vetores": 6,
+"herdado": false,
+"flags": 1,
+"bytes": 38
+},
+{
+"nome": "74368",
+"pinos": 16,
+"vetores": 8,
+"herdado": false,
+"flags": 1,
+"bytes": 43
+},
+{
+"nome": "74373",
+"pinos": 20,
+"vetores": 19,
+"herdado": false,
+"flags": 3,
+"bytes": 88
+},
+{
+"nome": "74374",
+"pinos": 20,
+"vetores": 17,
+"herdado": false,
+"flags": 3,
+"bytes": 79
+},
+{
+"nome": "74375",
+"pinos": 16,
+"vetores": 37,
+"herdado": false,
+"flags": 1,
+"bytes": 107
+},
+{
+"nome": "74376",
+"pinos": 16,
+"vetores": 76,
+"herdado": false,
+"flags": 2,
+"bytes": 166
+},
+{
+"nome": "74377",
+"pinos": 20,
+"vetores": 17,
+"herdado": false,
+"flags": 1,
+"bytes": 79
+},
+{
+"nome": "74378",
+"pinos": 16,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 65
+},
+{
+"nome": "74379",
+"pinos": 16,
+"vetores": 23,
+"herdado": false,
+"flags": 0,
+"bytes": 90
+},
+{
+"nome": "74381",
+"pinos": 20,
+"vetores": 137,
+"herdado": false,
+"flags": 2,
+"bytes": 366
+},
+{
+"nome": "74382",
+"pinos": 20,
+"vetores": 136,
+"herdado": false,
+"flags": 2,
+"bytes": 363
+},
+{
+"nome": "74386",
+"pinos": 14,
+"vetores": 5,
+"herdado": false,
+"flags": 0,
+"bytes": 31
+},
+{
+"nome": "74390",
+"pinos": 16,
+"vetores": 38,
+"herdado": false,
+"flags": 1,
+"bytes": 104
+},
+{
+"nome": "74393",
+"pinos": 14,
+"vetores": 58,
+"herdado": false,
+"flags": 1,
+"bytes": 125
+},
+{
+"nome": "74395",
+"pinos": 16,
+"vetores": 28,
+"herdado": false,
+"flags": 0,
+"bytes": 90
+},
+{
+"nome": "74398",
+"pinos": 20,
+"vetores": 22,
+"herdado": false,
+"flags": 2,
+"bytes": 98
+},
+{
+"nome": "74399",
+"pinos": 16,
+"vetores": 24,
+"herdado": false,
+"flags": 1,
+"bytes": 80
+},
+{
+"nome": "74425",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 2,
+"bytes": 31
+},
+{
+"nome": "74426",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 2,
+"bytes": 31
+},
+{
+"nome": "74465",
+"pinos": 20,
+"vetores": 14,
+"herdado": false,
+"flags": 2,
+"bytes": 69
+},
+{
+"nome": "74466",
+"pinos": 20,
+"vetores": 15,
+"herdado": false,
+"flags": 2,
+"bytes": 72
+},
+{
+"nome": "74467",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 2,
+"bytes": 46
+},
+{
+"nome": "74468",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 2,
+"bytes": 46
+},
+{
+"nome": "74490",
+"pinos": 16,
+"vetores": 43,
+"herdado": false,
+"flags": 1,
+"bytes": 109
+},
+{
+"nome": "74518",
+"pinos": 20,
+"vetores": 42,
+"herdado": false,
+"flags": 0,
+"bytes": 118
+},
+{
+"nome": "74519",
+"pinos": 20,
+"vetores": 43,
+"herdado": false,
+"flags": 0,
+"bytes": 120
+},
+{
+"nome": "74520",
+"pinos": 20,
+"vetores": 42,
+"herdado": false,
+"flags": 0,
+"bytes": 118
+},
+{
+"nome": "74521",
+"pinos": 20,
+"vetores": 43,
+"herdado": false,
+"flags": 0,
+"bytes": 120
+},
+{
+"nome": "74522",
+"pinos": 20,
+"vetores": 43,
+"herdado": false,
+"flags": 0,
+"bytes": 120
+},
+{
+"nome": "74533",
+"pinos": 20,
+"vetores": 23,
+"herdado": false,
+"flags": 0,
+"bytes": 101
+},
+{
+"nome": "74534",
+"pinos": 20,
+"vetores": 21,
+"herdado": false,
+"flags": 0,
+"bytes": 92
+},
+{
+"nome": "74540",
+"pinos": 20,
+"vetores": 15,
+"herdado": false,
+"flags": 0,
+"bytes": 72
+},
+{
+"nome": "74541",
+"pinos": 20,
+"vetores": 17,
+"herdado": false,
+"flags": 0,
+"bytes": 79
+},
+{
+"nome": "74563",
+"pinos": 20,
+"vetores": 27,
+"herdado": false,
+"flags": 0,
+"bytes": 115
+},
+{
+"nome": "74564",
+"pinos": 20,
+"vetores": 19,
+"herdado": false,
+"flags": 0,
+"bytes": 85
+},
+{
+"nome": "74568",
+"pinos": 20,
+"vetores": 55,
+"herdado": false,
+"flags": 0,
+"bytes": 182
+},
+{
+"nome": "74569",
+"pinos": 20,
+"vetores": 61,
+"herdado": false,
+"flags": 0,
+"bytes": 199
+},
+{
+"nome": "74573",
+"pinos": 20,
+"vetores": 16,
+"herdado": false,
+"flags": 0,
+"bytes": 75
+},
+{
+"nome": "74574",
+"pinos": 20,
+"vetores": 20,
+"herdado": false,
+"flags": 0,
+"bytes": 88
+},
+{
+"nome": "74576",
+"pinos": 20,
+"vetores": 20,
+"herdado": false,
+"flags": 0,
+"bytes": 91
+},
+{
+"nome": "74580",
+"pinos": 20,
+"vetores": 19,
+"herdado": false,
+"flags": 0,
+"bytes": 85
+},
+{
+"nome": "74589",
+"pinos": 16,
+"vetores": 82,
+"herdado": false,
+"flags": 0,
+"bytes": 198
+},
+{
+"nome": "74590",
+"pinos": 16,
+"vetores": 322,
+"herdado": false,
+"flags": 0,
+"bytes": 989
+},
+{
+"nome": "74591",
+"pinos": 16,
+"vetores": 322,
+"herdado": false,
+"flags": 0,
+"bytes": 949
+},
+{
+"nome": "74594",
+"pinos": 16,
+"vetores": 37,
+"herdado": false,
+"flags": 0,
+"bytes": 97
+},
+{
+"nome": "74595",
+"pinos": 16,
+"vetores": 39,
+"herdado": false,
+"flags": 0,
+"bytes": 136
+},
+{
+"nome": "74596",
+"pinos": 16,
+"vetores": 50,
+"herdado": false,
+"flags": 0,
+"bytes": 173
+},
+{
+"nome": "74597",
+"pinos": 16,
+"vetores": 164,
+"herdado": false,
+"flags": 0,
+"bytes": 372
+},
+{
+"nome": "74599",
+"pinos": 16,
+"vetores": 107,
+"herdado": false,
+"flags": 2,
+"bytes": 237
+},
+{
+"nome": "74620",
+"pinos": 20,
+"vetores": 50,
+"herdado": false,
+"flags": 0,
+"bytes": 336
+},
+{
+"nome": "74621",
+"pinos": 20,
+"vetores": 51,
+"herdado": false,
+"flags": 2,
+"bytes": 342
+},
+{
+"nome": "74622",
+"pinos": 20,
+"vetores": 48,
+"herdado": false,
+"flags": 2,
+"bytes": 323
+},
+{
+"nome": "74623",
+"pinos": 20,
+"vetores": 74,
+"herdado": false,
+"flags": 0,
+"bytes": 486
+},
+{
+"nome": "74638",
+"pinos": 20,
+"vetores": 89,
+"herdado": false,
+"flags": 2,
+"bytes": 580
+},
+{
+"nome": "74639",
+"pinos": 20,
+"vetores": 42,
+"herdado": false,
+"flags": 2,
+"bytes": 286
+},
+{
+"nome": "74640",
+"pinos": 20,
+"vetores": 34,
+"herdado": false,
+"flags": 1,
+"bytes": 236
+},
+{
+"nome": "74641",
+"pinos": 20,
+"vetores": 57,
+"herdado": false,
+"flags": 2,
+"bytes": 380
+},
+{
+"nome": "74642",
+"pinos": 20,
+"vetores": 67,
+"herdado": false,
+"flags": 2,
+"bytes": 442
+},
+{
+"nome": "74643",
+"pinos": 20,
+"vetores": 58,
+"herdado": false,
+"flags": 1,
+"bytes": 386
+},
+{
+"nome": "74644",
+"pinos": 20,
+"vetores": 66,
+"herdado": false,
+"flags": 2,
+"bytes": 436
+},
+{
+"nome": "74645",
+"pinos": 20,
+"vetores": 82,
+"herdado": false,
+"flags": 1,
+"bytes": 536
+},
+{
+"nome": "74668",
+"pinos": 16,
+"vetores": 49,
+"herdado": false,
+"flags": 1,
+"bytes": 146
+},
+{
+"nome": "74669",
+"pinos": 16,
+"vetores": 60,
+"herdado": false,
+"flags": 1,
+"bytes": 173
+},
+{
+"nome": "74670",
+"pinos": 16,
+"vetores": 80,
+"herdado": false,
+"flags": 1,
+"bytes": 203
+},
+{
+"nome": "74682",
+"pinos": 20,
+"vetores": 45,
+"herdado": false,
+"flags": 0,
+"bytes": 125
+},
+{
+"nome": "74683",
+"pinos": 20,
+"vetores": 45,
+"herdado": false,
+"flags": 0,
+"bytes": 125
+},
+{
+"nome": "74684",
+"pinos": 20,
+"vetores": 49,
+"herdado": false,
+"flags": 0,
+"bytes": 134
+},
+{
+"nome": "74685",
+"pinos": 20,
+"vetores": 49,
+"herdado": false,
+"flags": 0,
+"bytes": 134
+},
+{
+"nome": "74688",
+"pinos": 20,
+"vetores": 42,
+"herdado": false,
+"flags": 0,
+"bytes": 118
+},
+{
+"nome": "74689",
+"pinos": 20,
+"vetores": 42,
+"herdado": false,
+"flags": 2,
+"bytes": 118
+},
+{
+"nome": "74690",
+"pinos": 20,
+"vetores": 94,
+"herdado": false,
+"flags": 0,
+"bytes": 317
+},
+{
+"nome": "74691",
+"pinos": 20,
+"vetores": 92,
+"herdado": false,
+"flags": 0,
+"bytes": 299
+},
+{
+"nome": "74692",
+"pinos": 20,
+"vetores": 152,
+"herdado": false,
+"flags": 0,
+"bytes": 498
+},
+{
+"nome": "74693",
+"pinos": 20,
+"vetores": 70,
+"herdado": false,
+"flags": 2,
+"bytes": 242
+},
+{
+"nome": "74696",
+"pinos": 20,
+"vetores": 77,
+"herdado": false,
+"flags": 0,
+"bytes": 254
+},
+{
+"nome": "74697",
+"pinos": 20,
+"vetores": 82,
+"herdado": false,
+"flags": 0,
+"bytes": 269
+},
+{
+"nome": "74698",
+"pinos": 20,
+"vetores": 90,
+"herdado": false,
+"flags": 0,
+"bytes": 305
+},
+{
+"nome": "74699",
+"pinos": 20,
+"vetores": 88,
+"herdado": false,
+"flags": 0,
+"bytes": 298
+},
+{
+"nome": "74740",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 2,
+"bytes": 46
+},
+{
+"nome": "74741",
+"pinos": 20,
+"vetores": 8,
+"herdado": false,
+"flags": 2,
+"bytes": 49
+},
+{
+"nome": "74744",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 2,
+"bytes": 46
+},
+{
+"nome": "74756",
+"pinos": 20,
+"vetores": 8,
+"herdado": false,
+"flags": 2,
+"bytes": 41
+},
+{
+"nome": "74757",
+"pinos": 20,
+"vetores": 8,
+"herdado": false,
+"flags": 2,
+"bytes": 41
+},
+{
+"nome": "74758",
+"pinos": 14,
+"vetores": 42,
+"herdado": false,
+"flags": 2,
+"bytes": 160
+},
+{
+"nome": "74759",
+"pinos": 14,
+"vetores": 33,
+"herdado": false,
+"flags": 2,
+"bytes": 131
+},
+{
+"nome": "74760",
+"pinos": 20,
+"vetores": 8,
+"herdado": false,
+"flags": 2,
+"bytes": 41
+},
+{
+"nome": "74762",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 2,
+"bytes": 39
+},
+{
+"nome": "74763",
+"pinos": 20,
+"vetores": 9,
+"herdado": false,
+"flags": 2,
+"bytes": 44
+},
+{
+"nome": "74795",
+"pinos": 20,
+"vetores": 16,
+"herdado": false,
+"flags": 2,
+"bytes": 75
+},
+{
+"nome": "74796",
+"pinos": 20,
+"vetores": 16,
+"herdado": false,
+"flags": 2,
+"bytes": 75
+},
+{
+"nome": "74797",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 2,
+"bytes": 46
+},
+{
+"nome": "74798",
+"pinos": 20,
+"vetores": 6,
+"herdado": false,
+"flags": 2,
+"bytes": 43
+},
+{
+"nome": "74804",
+"pinos": 20,
+"vetores": 4,
+"herdado": false,
+"flags": 0,
+"bytes": 32
+},
+{
+"nome": "74805",
+"pinos": 20,
+"vetores": 4,
+"herdado": false,
+"flags": 0,
+"bytes": 32
+},
+{
+"nome": "74808",
+"pinos": 20,
+"vetores": 4,
+"herdado": false,
+"flags": 0,
+"bytes": 32
+},
+{
+"nome": "74832",
+"pinos": 20,
+"vetores": 4,
+"herdado": false,
+"flags": 0,
+"bytes": 32
+},
+{
+"nome": "741000",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 30
+},
+{
+"nome": "741002",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 30
+},
+{
+"nome": "741003",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 30
+},
+{
+"nome": "741004",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 3,
+"bytes": 27
+},
+{
+"nome": "741005",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 3,
+"bytes": 27
+},
+{
+"nome": "741008",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 30
+},
+{
+"nome": "741010",
+"pinos": 14,
+"vetores": 10,
+"herdado": false,
+"flags": 3,
+"bytes": 39
+},
+{
+"nome": "741011",
+"pinos": 14,
+"vetores": 9,
+"herdado": false,
+"flags": 3,
+"bytes": 38
+},
+{
+"nome": "741020",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 3,
+"bytes": 44
+},
+{
+"nome": "741032",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 30
+},
+{
+"nome": "741034",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 3,
+"bytes": 27
+},
+{
+"nome": "741035",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 3,
+"bytes": 27
+},
+{
+"nome": "741240",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 3,
+"bytes": 47
+},
+{
+"nome": "741244",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 3,
+"bytes": 47
+},
+{
+"nome": "741245",
+"pinos": 20,
+"vetores": 66,
+"herdado": false,
+"flags": 3,
+"bytes": 437
+},
+{
+"nome": "741640",
+"pinos": 20,
+"vetores": 65,
+"herdado": false,
+"flags": 3,
+"bytes": 431
+},
+{
+"nome": "741645",
+"pinos": 20,
+"vetores": 66,
+"herdado": false,
+"flags": 3,
+"bytes": 437
+},
+{
+"nome": "742240",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 3,
+"bytes": 47
+},
+{
+"nome": "742241",
+"pinos": 20,
+"vetores": 6,
+"herdado": false,
+"flags": 3,
+"bytes": 44
+},
+{
+"nome": "742244",
+"pinos": 20,
+"vetores": 6,
+"herdado": false,
+"flags": 3,
+"bytes": 44
+},
+{
+"nome": "742245",
+"pinos": 20,
+"vetores": 34,
+"herdado": false,
+"flags": 3,
+"bytes": 237
+},
+{
+"nome": "742373",
+"pinos": 20,
+"vetores": 24,
+"herdado": false,
+"flags": 3,
+"bytes": 105
+},
+{
+"nome": "742374",
+"pinos": 20,
+"vetores": 21,
+"herdado": false,
+"flags": 3,
+"bytes": 95
+},
+{
+"nome": "742540",
+"pinos": 20,
+"vetores": 17,
+"herdado": false,
+"flags": 3,
+"bytes": 80
+},
+{
+"nome": "742541",
+"pinos": 20,
+"vetores": 15,
+"herdado": false,
+"flags": 3,
+"bytes": 73
+},
+{
+"nome": "742645",
+"pinos": 20,
+"vetores": 36,
+"herdado": false,
+"flags": 3,
+"bytes": 249
+},
+{
+"nome": "747001",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 30
+},
+{
+"nome": "747002",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 30
+},
+{
+"nome": "747032",
+"pinos": 14,
+"vetores": 4,
+"herdado": false,
+"flags": 3,
+"bytes": 30
+},
+{
+"nome": "747266",
+"pinos": 14,
+"vetores": 5,
+"herdado": false,
+"flags": 3,
+"bytes": 32
+},
+{
+"nome": "74445",
+"pinos": 16,
+"vetores": 16,
+"herdado": false,
+"flags": 0,
+"bytes": 51
+},
+{
+"nome": "74902",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 1,
+"bytes": 26
+},
+{
+"nome": "7478",
+"pinos": 14,
+"vetores": 10,
+"herdado": true,
+"flags": 1,
+"bytes": 37
+},
+{
+"nome": "74123",
+"pinos": 16,
+"vetores": 6,
+"herdado": true,
+"flags": 0,
+"bytes": 28
+}
+],
+"TAB40.LIB": [
+{
+"nome": "4000",
+"pinos": 14,
+"vetores": 8,
+"herdado": false,
+"flags": 1,
+"bytes": 32
+},
+{
+"nome": "4001",
+"pinos": 14,
+"vetores": 5,
+"herdado": false,
+"flags": 1,
+"bytes": 30
+},
+{
+"nome": "4002",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 42
+},
+{
+"nome": "4006",
+"pinos": 14,
+"vetores": 56,
+"herdado": false,
+"flags": 1,
+"bytes": 148
+},
+{
+"nome": "4008",
+"pinos": 16,
+"vetores": 82,
+"herdado": false,
+"flags": 1,
+"bytes": 166
+},
+{
+"nome": "4009",
+"pinos": 16,
+"vetores": 2,
+"herdado": false,
+"flags": 1,
+"bytes": 25
+},
+{
+"nome": "4010",
+"pinos": 16,
+"vetores": 2,
+"herdado": false,
+"flags": 1,
+"bytes": 25
+},
+{
+"nome": "4011",
+"pinos": 14,
+"vetores": 5,
+"herdado": false,
+"flags": 1,
+"bytes": 30
+},
+{
+"nome": "4012",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 42
+},
+{
+"nome": "4013",
+"pinos": 14,
+"vetores": 23,
+"herdado": false,
+"flags": 1,
+"bytes": 60
+},
+{
+"nome": "4014",
+"pinos": 16,
+"vetores": 54,
+"herdado": false,
+"flags": 1,
+"bytes": 144
+},
+{
+"nome": "4015",
+"pinos": 16,
+"vetores": 34,
+"herdado": false,
+"flags": 1,
+"bytes": 99
+},
+{
+"nome": "4016",
+"pinos": 14,
+"vetores": 6,
+"herdado": false,
+"flags": 1,
+"bytes": 34
+},
+{
+"nome": "4017",
+"pinos": 16,
+"vetores": 37,
+"herdado": false,
+"flags": 1,
+"bytes": 92
+},
+{
+"nome": "4018",
+"pinos": 16,
+"vetores": 39,
+"herdado": false,
+"flags": 0,
+"bytes": 96
+},
+{
+"nome": "4019",
+"pinos": 16,
+"vetores": 26,
+"herdado": false,
+"flags": 0,
+"bytes": 68
+},
+{
+"nome": "4020",
+"pinos": 16,
+"vetores": 618,
+"herdado": false,
+"flags": 0,
+"bytes": 872
+},
+{
+"nome": "4021",
+"pinos": 16,
+"vetores": 157,
+"herdado": false,
+"flags": 0,
+"bytes": 317
+},
+{
+"nome": "4022",
+"pinos": 16,
+"vetores": 33,
+"herdado": false,
+"flags": 1,
+"bytes": 76
+},
+{
+"nome": "4023",
+"pinos": 14,
+"vetores": 17,
+"herdado": false,
+"flags": 1,
+"bytes": 48
+},
+{
+"nome": "4024",
+"pinos": 14,
+"vetores": 148,
+"herdado": false,
+"flags": 0,
+"bytes": 207
+},
+{
+"nome": "4025",
+"pinos": 14,
+"vetores": 12,
+"herdado": false,
+"flags": 1,
+"bytes": 40
+},
+{
+"nome": "4026",
+"pinos": 16,
+"vetores": 31,
+"herdado": false,
+"flags": 0,
+"bytes": 81
+},
+{
+"nome": "4027",
+"pinos": 16,
+"vetores": 34,
+"herdado": false,
+"flags": 1,
+"bytes": 99
+},
+{
+"nome": "4028",
+"pinos": 16,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 50
+},
+{
+"nome": "4029",
+"pinos": 16,
+"vetores": 80,
+"herdado": false,
+"flags": 0,
+"bytes": 172
+},
+{
+"nome": "4030",
+"pinos": 14,
+"vetores": 5,
+"herdado": false,
+"flags": 1,
+"bytes": 30
+},
+{
+"nome": "4033",
+"pinos": 16,
+"vetores": 37,
+"herdado": false,
+"flags": 0,
+"bytes": 92
+},
+{
+"nome": "4035",
+"pinos": 16,
+"vetores": 78,
+"herdado": false,
+"flags": 1,
+"bytes": 169
+},
+{
+"nome": "4040",
+"pinos": 16,
+"vetores": 618,
+"herdado": false,
+"flags": 1,
+"bytes": 949
+},
+{
+"nome": "4041",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 1,
+"bytes": 25
+},
+{
+"nome": "4042",
+"pinos": 16,
+"vetores": 31,
+"herdado": false,
+"flags": 1,
+"bytes": 108
+},
+{
+"nome": "4043",
+"pinos": 16,
+"vetores": 32,
+"herdado": false,
+"flags": 1,
+"bytes": 90
+},
+{
+"nome": "4044",
+"pinos": 16,
+"vetores": 47,
+"herdado": false,
+"flags": 1,
+"bytes": 122
+},
+{
+"nome": "4048",
+"pinos": 16,
+"vetores": 113,
+"herdado": false,
+"flags": 0,
+"bytes": 234
+},
+{
+"nome": "4049",
+"pinos": 16,
+"vetores": 2,
+"herdado": false,
+"flags": 1,
+"bytes": 25
+},
+{
+"nome": "4050",
+"pinos": 16,
+"vetores": 2,
+"herdado": false,
+"flags": 1,
+"bytes": 25
+},
+{
+"nome": "4051",
+"pinos": 16,
+"vetores": 74,
+"herdado": false,
+"flags": 1,
+"bytes": 152
+},
+{
+"nome": "4052",
+"pinos": 16,
+"vetores": 42,
+"herdado": false,
+"flags": 1,
+"bytes": 101
+},
+{
+"nome": "4053",
+"pinos": 16,
+"vetores": 26,
+"herdado": false,
+"flags": 1,
+"bytes": 74
+},
+{
+"nome": "4060",
+"pinos": 16,
+"vetores": 617,
+"herdado": false,
+"flags": 0,
+"bytes": 717
+},
+{
+"nome": "4063",
+"pinos": 16,
+"vetores": 84,
+"herdado": false,
+"flags": 0,
+"bytes": 201
+},
+{
+"nome": "4066",
+"pinos": 14,
+"vetores": 5,
+"herdado": false,
+"flags": 1,
+"bytes": 32
+},
+{
+"nome": "4068",
+"pinos": 14,
+"vetores": 32,
+"herdado": false,
+"flags": 1,
+"bytes": 58
+},
+{
+"nome": "4069",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 1,
+"bytes": 25
+},
+{
+"nome": "4070",
+"pinos": 14,
+"vetores": 6,
+"herdado": false,
+"flags": 1,
+"bytes": 31
+},
+{
+"nome": "4071",
+"pinos": 14,
+"vetores": 6,
+"herdado": false,
+"flags": 1,
+"bytes": 31
+},
+{
+"nome": "4072",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 42
+},
+{
+"nome": "4073",
+"pinos": 14,
+"vetores": 13,
+"herdado": false,
+"flags": 1,
+"bytes": 42
+},
+{
+"nome": "4075",
+"pinos": 14,
+"vetores": 9,
+"herdado": false,
+"flags": 1,
+"bytes": 36
+},
+{
+"nome": "4076",
+"pinos": 16,
+"vetores": 30,
+"herdado": false,
+"flags": 1,
+"bytes": 94
+},
+{
+"nome": "4077",
+"pinos": 14,
+"vetores": 5,
+"herdado": false,
+"flags": 1,
+"bytes": 30
+},
+{
+"nome": "4078",
+"pinos": 14,
+"vetores": 34,
+"herdado": false,
+"flags": 1,
+"bytes": 61
+},
+{
+"nome": "4081",
+"pinos": 14,
+"vetores": 6,
+"herdado": false,
+"flags": 1,
+"bytes": 31
+},
+{
+"nome": "4082",
+"pinos": 14,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 42
+},
+{
+"nome": "4085",
+"pinos": 14,
+"vetores": 32,
+"herdado": false,
+"flags": 0,
+"bytes": 70
+},
+{
+"nome": "4086",
+"pinos": 14,
+"vetores": 35,
+"herdado": false,
+"flags": 0,
+"bytes": 71
+},
+{
+"nome": "4093",
+"pinos": 14,
+"vetores": 6,
+"herdado": false,
+"flags": 1,
+"bytes": 31
+},
+{
+"nome": "4094",
+"pinos": 16,
+"vetores": 56,
+"herdado": false,
+"flags": 0,
+"bytes": 197
+},
+{
+"nome": "4095",
+"pinos": 14,
+"vetores": 128,
+"herdado": false,
+"flags": 0,
+"bytes": 246
+},
+{
+"nome": "4096",
+"pinos": 14,
+"vetores": 59,
+"herdado": false,
+"flags": 0,
+"bytes": 126
+},
+{
+"nome": "4099",
+"pinos": 16,
+"vetores": 83,
+"herdado": false,
+"flags": 0,
+"bytes": 168
+},
+{
+"nome": "4160",
+"pinos": 16,
+"vetores": 47,
+"herdado": false,
+"flags": 1,
+"bytes": 111
+},
+{
+"nome": "4161",
+"pinos": 16,
+"vetores": 50,
+"herdado": false,
+"flags": 1,
+"bytes": 116
+},
+{
+"nome": "4162",
+"pinos": 16,
+"vetores": 46,
+"herdado": false,
+"flags": 1,
+"bytes": 137
+},
+{
+"nome": "4163",
+"pinos": 16,
+"vetores": 51,
+"herdado": false,
+"flags": 1,
+"bytes": 150
+},
+{
+"nome": "4174",
+"pinos": 16,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 64
+},
+{
+"nome": "4175",
+"pinos": 16,
+"vetores": 17,
+"herdado": false,
+"flags": 1,
+"bytes": 71
+},
+{
+"nome": "4194",
+"pinos": 16,
+"vetores": 36,
+"herdado": false,
+"flags": 1,
+"bytes": 90
+},
+{
+"nome": "4502",
+"pinos": 16,
+"vetores": 14,
+"herdado": false,
+"flags": 0,
+"bytes": 57
+},
+{
+"nome": "4503",
+"pinos": 16,
+"vetores": 6,
+"herdado": false,
+"flags": 0,
+"bytes": 37
+},
+{
+"nome": "4504",
+"pinos": 16,
+"vetores": 3,
+"herdado": false,
+"flags": 0,
+"bytes": 27
+},
+{
+"nome": "4507",
+"pinos": 14,
+"vetores": 5,
+"herdado": false,
+"flags": 0,
+"bytes": 30
+},
+{
+"nome": "4510",
+"pinos": 16,
+"vetores": 42,
+"herdado": false,
+"flags": 0,
+"bytes": 101
+},
+{
+"nome": "4511",
+"pinos": 16,
+"vetores": 89,
+"herdado": false,
+"flags": 0,
+"bytes": 178
+},
+{
+"nome": "4512",
+"pinos": 16,
+"vetores": 96,
+"herdado": false,
+"flags": 0,
+"bytes": 202
+},
+{
+"nome": "4516",
+"pinos": 16,
+"vetores": 58,
+"herdado": false,
+"flags": 0,
+"bytes": 124
+},
+{
+"nome": "4518",
+"pinos": 16,
+"vetores": 43,
+"herdado": false,
+"flags": 0,
+"bytes": 103
+},
+{
+"nome": "4519",
+"pinos": 16,
+"vetores": 27,
+"herdado": false,
+"flags": 0,
+"bytes": 70
+},
+{
+"nome": "4520",
+"pinos": 16,
+"vetores": 55,
+"herdado": false,
+"flags": 0,
+"bytes": 132
+},
+{
+"nome": "4522",
+"pinos": 16,
+"vetores": 41,
+"herdado": false,
+"flags": 0,
+"bytes": 104
+},
+{
+"nome": "4526",
+"pinos": 16,
+"vetores": 43,
+"herdado": false,
+"flags": 0,
+"bytes": 108
+},
+{
+"nome": "4531",
+"pinos": 16,
+"vetores": 32,
+"herdado": false,
+"flags": 0,
+"bytes": 78
+},
+{
+"nome": "4532",
+"pinos": 16,
+"vetores": 76,
+"herdado": false,
+"flags": 0,
+"bytes": 155
+},
+{
+"nome": "4539",
+"pinos": 16,
+"vetores": 58,
+"herdado": false,
+"flags": 0,
+"bytes": 124
+},
+{
+"nome": "4543",
+"pinos": 16,
+"vetores": 98,
+"herdado": false,
+"flags": 0,
+"bytes": 194
+},
+{
+"nome": "4551",
+"pinos": 16,
+"vetores": 14,
+"herdado": false,
+"flags": 0,
+"bytes": 45
+},
+{
+"nome": "4555",
+"pinos": 16,
+"vetores": 8,
+"herdado": false,
+"flags": 0,
+"bytes": 36
+},
+{
+"nome": "4556",
+"pinos": 16,
+"vetores": 8,
+"herdado": false,
+"flags": 0,
+"bytes": 36
+},
+{
+"nome": "4557",
+"pinos": 16,
+"vetores": 224,
+"herdado": false,
+"flags": 0,
+"bytes": 414
+},
+{
+"nome": "4562",
+"pinos": 14,
+"vetores": 271,
+"herdado": false,
+"flags": 0,
+"bytes": 632
+},
+{
+"nome": "4572",
+"pinos": 16,
+"vetores": 4,
+"herdado": false,
+"flags": 0,
+"bytes": 29
+},
+{
+"nome": "4584",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 0,
+"bytes": 25
+},
+{
+"nome": "4585",
+"pinos": 16,
+"vetores": 85,
+"herdado": false,
+"flags": 0,
+"bytes": 203
+},
+{
+"nome": "4724",
+"pinos": 16,
+"vetores": 83,
+"herdado": false,
+"flags": 1,
+"bytes": 168
+},
+{
+"nome": "40102",
+"pinos": 16,
+"vetores": 111,
+"herdado": false,
+"flags": 0,
+"bytes": 232
+},
+{
+"nome": "40103",
+"pinos": 16,
+"vetores": 199,
+"herdado": false,
+"flags": 0,
+"bytes": 397
+},
+{
+"nome": "40104",
+"pinos": 16,
+"vetores": 31,
+"herdado": false,
+"flags": 0,
+"bytes": 97
+},
+{
+"nome": "40106",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 1,
+"bytes": 26
+},
+{
+"nome": "40107",
+"pinos": 8,
+"vetores": 4,
+"herdado": false,
+"flags": 0,
+"bytes": 26
+},
+{
+"nome": "40160",
+"pinos": 16,
+"vetores": 46,
+"herdado": false,
+"flags": 1,
+"bytes": 110
+},
+{
+"nome": "40161",
+"pinos": 16,
+"vetores": 51,
+"herdado": false,
+"flags": 1,
+"bytes": 113
+},
+{
+"nome": "40162",
+"pinos": 16,
+"vetores": 41,
+"herdado": false,
+"flags": 1,
+"bytes": 126
+},
+{
+"nome": "40163",
+"pinos": 16,
+"vetores": 51,
+"herdado": false,
+"flags": 1,
+"bytes": 151
+},
+{
+"nome": "40174",
+"pinos": 16,
+"vetores": 16,
+"herdado": false,
+"flags": 1,
+"bytes": 63
+},
+{
+"nome": "40175",
+"pinos": 16,
+"vetores": 17,
+"herdado": false,
+"flags": 1,
+"bytes": 70
+},
+{
+"nome": "40192",
+"pinos": 16,
+"vetores": 44,
+"herdado": false,
+"flags": 0,
+"bytes": 139
+},
+{
+"nome": "40193",
+"pinos": 16,
+"vetores": 60,
+"herdado": false,
+"flags": 1,
+"bytes": 143
+},
+{
+"nome": "40194",
+"pinos": 16,
+"vetores": 44,
+"herdado": false,
+"flags": 1,
+"bytes": 128
+},
+{
+"nome": "40195",
+"pinos": 16,
+"vetores": 36,
+"herdado": false,
+"flags": 0,
+"bytes": 113
+},
+{
+"nome": "40240",
+"pinos": 20,
+"vetores": 6,
+"herdado": false,
+"flags": 0,
+"bytes": 43
+},
+{
+"nome": "40244",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 0,
+"bytes": 46
+},
+{
+"nome": "40245",
+"pinos": 20,
+"vetores": 42,
+"herdado": false,
+"flags": 0,
+"bytes": 286
+},
+{
+"nome": "40257",
+"pinos": 16,
+"vetores": 30,
+"herdado": false,
+"flags": 0,
+"bytes": 91
+},
+{
+"nome": "40373",
+"pinos": 20,
+"vetores": 84,
+"herdado": false,
+"flags": 0,
+"bytes": 296
+},
+{
+"nome": "40374",
+"pinos": 20,
+"vetores": 21,
+"herdado": false,
+"flags": 0,
+"bytes": 94
+},
+{
+"nome": "40014",
+"pinos": 14,
+"vetores": 2,
+"herdado": false,
+"flags": 0,
+"bytes": 26
+},
+{
+"nome": "4054",
+"pinos": 16,
+"vetores": 4,
+"herdado": true,
+"flags": 0,
+"bytes": 27
+},
+{
+"nome": "40123",
+"pinos": 16,
+"vetores": 1,
+"herdado": true,
+"flags": 0,
+"bytes": 23
+},
+{
+"nome": "4521",
+"pinos": 16,
+"vetores": 263,
+"herdado": true,
+"flags": 0,
+"bytes": 483
+},
+{
+"nome": "4538",
+"pinos": 16,
+"vetores": 4,
+"herdado": true,
+"flags": 0,
+"bytes": 24
+}
+],
+"TABINT.LIB": [
+{
+"nome": "8T95",
+"pinos": 16,
+"vetores": 16,
+"herdado": false,
+"flags": 0,
+"bytes": 62
+},
+{
+"nome": "8T96",
+"pinos": 16,
+"vetores": 14,
+"herdado": false,
+"flags": 0,
+"bytes": 57
+},
+{
+"nome": "8T97",
+"pinos": 16,
+"vetores": 8,
+"herdado": false,
+"flags": 0,
+"bytes": 42
+},
+{
+"nome": "8T98",
+"pinos": 16,
+"vetores": 7,
+"herdado": false,
+"flags": 0,
+"bytes": 40
+},
+{
+"nome": "8095",
+"pinos": 16,
+"vetores": 17,
+"herdado": false,
+"flags": 0,
+"bytes": 65
+},
+{
+"nome": "8096",
+"pinos": 16,
+"vetores": 16,
+"herdado": false,
+"flags": 0,
+"bytes": 62
+},
+{
+"nome": "8097",
+"pinos": 16,
+"vetores": 6,
+"herdado": false,
+"flags": 0,
+"bytes": 37
+},
+{
+"nome": "8098",
+"pinos": 16,
+"vetores": 7,
+"herdado": false,
+"flags": 0,
+"bytes": 40
+},
+{
+"nome": "81LS95",
+"pinos": 20,
+"vetores": 15,
+"herdado": false,
+"flags": 0,
+"bytes": 73
+},
+{
+"nome": "81LS96",
+"pinos": 20,
+"vetores": 15,
+"herdado": false,
+"flags": 0,
+"bytes": 73
+},
+{
+"nome": "81LS97",
+"pinos": 20,
+"vetores": 6,
+"herdado": false,
+"flags": 0,
+"bytes": 44
+},
+{
+"nome": "81LS98",
+"pinos": 20,
+"vetores": 7,
+"herdado": false,
+"flags": 0,
+"bytes": 47
+},
+{
+"nome": "9300",
+"pinos": 16,
+"vetores": 32,
+"herdado": false,
+"flags": 0,
+"bytes": 82
+},
+{
+"nome": "9310",
+"pinos": 16,
+"vetores": 44,
+"herdado": false,
+"flags": 0,
+"bytes": 105
+},
+{
+"nome": "9316",
+"pinos": 16,
+"vetores": 53,
+"herdado": false,
+"flags": 0,
+"bytes": 122
+},
+{
+"nome": "9318",
+"pinos": 16,
+"vetores": 75,
+"herdado": false,
+"flags": 0,
+"bytes": 154
+},
+{
+"nome": "9321",
+"pinos": 16,
+"vetores": 8,
+"herdado": false,
+"flags": 0,
+"bytes": 36
+},
+{
+"nome": "9322",
+"pinos": 16,
+"vetores": 28,
+"herdado": false,
+"flags": 0,
+"bytes": 71
+},
+{
+"nome": "9334",
+"pinos": 16,
+"vetores": 83,
+"herdado": false,
+"flags": 0,
+"bytes": 168
+},
+{
+"nome": "9342",
+"pinos": 16,
+"vetores": 128,
+"herdado": false,
+"flags": 0,
+"bytes": 246
+},
+{
+"nome": "8205",
+"pinos": 16,
+"vetores": 64,
+"herdado": false,
+"flags": 0,
+"bytes": 134
+},
+{
+"nome": "3205",
+"pinos": 16,
+"vetores": 64,
+"herdado": false,
+"flags": 0,
+"bytes": 134
+},
+{
+"nome": "8216",
+"pinos": 16,
+"vetores": 26,
+"herdado": false,
+"flags": 0,
+"bytes": 107
+},
+{
+"nome": "8226",
+"pinos": 16,
+"vetores": 57,
+"herdado": false,
+"flags": 0,
+"bytes": 208
+},
+{
+"nome": "8282",
+"pinos": 20,
+"vetores": 65,
+"herdado": false,
+"flags": 0,
+"bytes": 234
+},
+{
+"nome": "8283",
+"pinos": 20,
+"vetores": 90,
+"herdado": false,
+"flags": 0,
+"bytes": 315
+},
+{
+"nome": "8286",
+"pinos": 20,
+"vetores": 42,
+"herdado": false,
+"flags": 0,
+"bytes": 285
+},
+{
+"nome": "8287",
+"pinos": 20,
+"vetores": 27,
+"herdado": false,
+"flags": 0,
+"bytes": 191
+},
+{
+"nome": "8288",
+"pinos": 20,
+"vetores": 178,
+"herdado": false,
+"flags": 0,
+"bytes": 690
+},
+{
+"nome": "8284A",
+"pinos": 18,
+"vetores": 198,
+"herdado": false,
+"flags": 8,
+"bytes": 320
+},
+{
+"nome": "555",
+"pinos": 8,
+"vetores": 14,
+"herdado": false,
+"flags": 4,
+"bytes": 30
+},
+{
+"nome": "7555",
+"pinos": 8,
+"vetores": 14,
+"herdado": false,
+"flags": 4,
+"bytes": 31
+},
+{
+"nome": "556",
+"pinos": 14,
+"vetores": 56,
+"herdado": false,
+"flags": 0,
+"bytes": 91
+},
+{
+"nome": "1489",
+"pinos": 14,
+"vetores": 10,
+"herdado": false,
+"flags": 0,
+"bytes": 32
+},
+{
+"nome": "1489A",
+"pinos": 14,
+"vetores": 10,
+"herdado": false,
+"flags": 0,
+"bytes": 33
+}
+]
+}
