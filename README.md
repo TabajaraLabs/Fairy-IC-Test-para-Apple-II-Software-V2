@@ -24,7 +24,7 @@ O programa original (disquete DOS 3.3, protegido contra cópia) foi preservado i
    - `IC_Tester_v14_completo_800K.po`: tudo num volume só, para CFFA, BOOTI, Floppy Emu e emuladores;
    - `IC_Tester_v14_disco1_TTL_HC.po` (opções A, C, D, E) e `IC_Tester_v14_disco2_CMOS.po` (B, D, E): disquetes de 5,25". Podem ser trocados no drive.
 
-   **Todas as imagens dão boot** e entram direto no menu. Q sai para o Bitsy Bye.
+   As três imagens são bootáveis e devem entrar direto no menu (**o boot ainda não foi testado num Apple real**). Q sai para o Bitsy Bye.
 2. Também dá para copiar os arquivos de `nova_versao/arquivos_v14/` para um diretório ProDOS e executar `ICTESTER.SYSTEM`.
 3. Escolha A, B, C, D ou E e informe o slot da placa.
 
